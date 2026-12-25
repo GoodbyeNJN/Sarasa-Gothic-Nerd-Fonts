@@ -69,6 +69,7 @@ jobs:
             'extralightitalic',
           ]
     env:
+      APPIMAGE_EXTRACT_AND_RUN: 1
       FILENAME: 'sarasa-${{ matrix.styles }}-${{ matrix.orthographies }}-${{ matrix.variants }}'
       NERD_FONTS_VERSION: v3.5.1
     steps:
@@ -190,6 +191,7 @@ jobs:
             'extralightitalic',
           ]
     env:
+      APPIMAGE_EXTRACT_AND_RUN: 1
       FILENAME: 'sarasa-${{ matrix.styles }}-${{ matrix.orthographies }}-${{ matrix.variants }}'
       NERD_FONTS_VERSION: v3.5.1
     steps:
